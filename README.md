@@ -8,6 +8,12 @@
 - **支持架构**：`armeabi-v7a` / `arm64-v8a` / `x86_64`
 
 ---
+![截图](/img/img1.png)
+![截图](/img/img2.png)
+![截图](/img/img3.png)
+![截图](/img/img4.png)
+![截图](/img/img5.png)
+![截图](/img/img6.png)
 
 ## ✨ 核心功能
 
