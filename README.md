@@ -32,18 +32,9 @@
 
 ---
 
-## 📁 代码结构
-
-- `app/src/main/java/com/mycar/music/MainActivity.kt`：主界面、播放器控制、歌词/律动显示、设置与广播接收
-- `app/src/main/java/com/mycar/music/MusicRepository.kt`：音乐、播客、有声书与广播数据请求与解析
-- `app/src/main/java/com/mycar/music/EqualizerView.kt`：均衡器视图
-- `app/src/main/java/com/mycar/music/AssetCrypto.kt`：加密资源包（`core.pak`）解密加载
-
----
-
 ## 🛠️ 编译构建
 
-工程根目录下提供 `build.bat`（会先加密资源打包生成 `core.pak`，再分 ABI 构建）：
+工程根目录下提供 `build.bat`：
 
 ```bat
 :: Debug 构建
